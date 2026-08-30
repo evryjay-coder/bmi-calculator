@@ -6,9 +6,9 @@ A command-line BMI (Body Mass Index) calculator built in Python. Takes a person'
 
 Run the script and enter your details when prompted:
 
-"""
+```
 python bmi_calculator.py
-"""
+```
 
 
 Enter your weight in kilograms and height in meters. The program calculates your BMI and tells you whether it falls into the Underweight, Normal weight, Overweight, or Obese range.
@@ -23,7 +23,10 @@ Enter your weight in kilograms and height in meters. The program calculates your
 
 ## Example
 
-"""What is your weight in kg? 70
+```
+What is your weight in kg? 70
+
 What is your height in meters? 1.75
+
 Your BMI is 22.9, which is considered Normal Weight.
-"""
+```
